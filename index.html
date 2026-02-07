@@ -117,8 +117,6 @@
                 }
             };
 
-            const isFormValid = firstName.trim() !== '' && lastName.trim() !== '';
-
             return (
                 <div className="container">
                     <h1>Full Name Display</h1>
@@ -145,15 +143,14 @@
                             />
                         </div>
 
-                        <button type="submit" disabled={!isFormValid}>
+                        <button type="submit">
                             Submit
                         </button>
                     </form>
 
                     {fullName && (
                         <div className="result">
-                            <span className="result-label">Full Name:</span>
-                            <span className="result-value">{fullName}</span>
+                            Full Name: {fullName}
                         </div>
                     )}
                 </div>
